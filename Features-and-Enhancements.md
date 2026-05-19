@@ -1,6 +1,6 @@
 # Cosmic Overhaul - Detailed Features
 
-<img width="1920" height="1080" alt="thumbnail" src="https://github.com/user-attachments/assets/dcf5d5a6-fd6d-44c1-b060-b8be77dfd8dc" />
+<img width="1200" height="400" alt="GitHubWiki_CO_Thumb" src="https://github.com/user-attachments/assets/ec905746-b76a-43b0-99a1-b4f0e2204d09" />
 
 Welcome to the **Cosmic Overhaul** official wiki! Below is a complete, user-facing rundown of the features currently included in the mod, complete with practical details on how each mechanic impacts your gameplay.
 
