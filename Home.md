@@ -15,3 +15,6 @@ Because Steam Workshop descriptions have strict character limits, this Wiki serv
 Cosmic Overhaul is a large-scale Avorion quality-of-life and systems-rebalance mod. It combines many battle-tested gameplay improvements into one package, with a strong focus on usability, economy flow, command simulation quality, and reducing friction in long campaigns. 
 
 *If you encounter bugs or have feature requests, please use the discussion threads on the Steam Workshop page or open an Issue right here on GitHub!*
+
+---
+###### *The Cosmic Series is actively developed to bring thoughtful, optimized life to the Avorion universe. If you enjoy the mod, consider [supporting my work on Ko-Fi](https://ko-fi.com/stormboxoriginal) or leaving a rating on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3315794988).*
