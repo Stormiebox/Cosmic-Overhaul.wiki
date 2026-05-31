@@ -1,6 +1,6 @@
-# Welcome to the Cosmic Overhaul Wiki
-
 <img width="1200" height="400" alt="GitHubWiki_CO_Thumb2" src="https://github.com/user-attachments/assets/ca0eb6e5-74d8-450d-862d-56e468719082" />
+
+# Welcome to the Cosmic Overhaul Wiki
 
 Welcome to the official documentation for **Cosmic Overhaul**! 
 
