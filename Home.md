@@ -1,5 +1,7 @@
 # Welcome to the Cosmic Overhaul Wiki
 
+<img width="1200" height="400" alt="GitHubWiki_CO_Thumb2" src="https://github.com/user-attachments/assets/ca0eb6e5-74d8-450d-862d-56e468719082" />
+
 Welcome to the official documentation for **Cosmic Overhaul**! 
 
 Because Steam Workshop descriptions have strict character limits, this Wiki serves as the central hub for all the deep-dive technical details, mechanical breakdowns, and systems overhauls for the mod. Whether you are looking to understand exactly how the new Smuggler's Market operates, or just want a full list of quality-of-life tweaks, you are in the right place.
