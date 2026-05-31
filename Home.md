@@ -8,6 +8,7 @@ Because Steam Workshop descriptions have strict character limits, this Wiki serv
 
 ### 📖 Wiki Contents
 
+* **[Player Guide](https://github.com/Stormiebox/Cosmic-Overhaul/wiki/Player-Guide):** A non-technical, plain-English guide designed to help players understand and immediately utilize the new mechanics, captain synergies, and empire management tools.
 * **[Features & Enhancements](https://github.com/Stormiebox/Cosmic-Overhaul/wiki/Features-and-Enhancements):** The complete, unabridged breakdown of every system, UI tweak, and captain command overhauled by this mod.
 * **[Installation & Compatibility](https://github.com/Stormiebox/Cosmic-Overhaul):** Guidelines on new save requirements and design principles (Redirects to the main repository page).
 * **[Steam Workshop Page](https://steamcommunity.com/sharedfiles/filedetails/?id=3315794988):** Head back to Steam to subscribe, read user discussions, or report bugs. 
