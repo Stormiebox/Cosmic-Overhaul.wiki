@@ -1,4 +1,4 @@
-<img width="1200" height="400" alt="GitHubWiki_CO_Thumb2" src="https://github.com/user-attachments/assets/ca0eb6e5-74d8-450d-862d-56e468719082" />
+<img width="1200" height="400" alt="GitHubWiki_CO_Thumb" src="https://github.com/user-attachments/assets/768cb63a-187e-4d5c-9aa8-a2774c419150" />
 
 # Welcome to the Cosmic Overhaul Wiki
 
